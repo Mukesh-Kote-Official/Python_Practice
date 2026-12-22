@@ -79,6 +79,63 @@
 #     print("not palidrome")
 
 
+# import random 
+
+# a = input("Enter Your number:--->")
+
+
+# if a.isdigit() and len(a) == 10:
+    
+#     print("number Succesfully")
+#     print("=" * 60)
+#     print("=" * 60)
+
+#     otp = random.randint(1000,9999)
+
+#     print("Your Otp is:--->",otp)
+
+#     o = input("Enter Your number:--->")
+
+#     if o.isdigit and len(o) == 4:
+
+#         if otp == o:
+
+#             print("Otp succesfully verified")
+        
+#         else:
+#             print("opt is Wrong")
+
+#     else:
+#         print("OTP must contain exactly 4 digits.")
+
+# else:
+#     print("Mobile Number is not correct!")
+
+
+
+
+# class Mukesh:
+#     def __init__(self,name,age,marks):
+#         self.name=name
+#         self.age=age
+#         self.marks=marks
+
+# s = Mukesh("mukesh",20,80)
+# print(s.name)
+# print(s.age)
+# print(s.marks)
+
+
+        
+
+# l = [1,0,1,2,3,0]
+
+# b = [i for i in l if i != 0 and i != 1] 
+
+# print(b)
+
+
+
 
 
 
