@@ -138,4 +138,22 @@
 
 
 
+# class BankAccount():
+#     def __init__(self,name,balence,deposit,withdrawal,current_balence):
+#         self.name = name
+#         self.balence = balence
+#         self.deposit = deposit
+#         self.withdrawal = withdrawal
+#         self.current_balence = current_balence
+
+# b = BankAccount("Mukesh",10000,5000,2000,13000)
+# print(b.name)
+# print(b.balence)
+# print(b.deposit)
+# print(b.withdrawal)
+# print(b.current_balence)        
+
+
+
+
 
