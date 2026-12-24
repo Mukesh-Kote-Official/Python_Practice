@@ -1,4 +1,3 @@
-         
 # a = input("Enter First Number:--->").strip()
 # b = input("Enter second Number:--->").strip()
 # c = input("Enter Third Number:--->").strip()
@@ -64,9 +63,6 @@
 #     print("Invalid number")
 
 
-
-
-
 # a = input("enter the word:--->")
 
 
@@ -79,13 +75,13 @@
 #     print("not palidrome")
 
 
-# import random 
+# import random
 
 # a = input("Enter Your number:--->")
 
 
 # if a.isdigit() and len(a) == 10:
-    
+
 #     print("number Succesfully")
 #     print("=" * 60)
 #     print("=" * 60)
@@ -101,7 +97,7 @@
 #         if otp == o:
 
 #             print("Otp succesfully verified")
-        
+
 #         else:
 #             print("opt is Wrong")
 
@@ -110,8 +106,6 @@
 
 # else:
 #     print("Mobile Number is not correct!")
-
-
 
 
 # class Mukesh:
@@ -126,16 +120,11 @@
 # print(s.marks)
 
 
-        
-
 # l = [1,0,1,2,3,0]
 
-# b = [i for i in l if i != 0 and i != 1] 
+# b = [i for i in l if i != 0 and i != 1]
 
 # print(b)
-
-
-
 
 
 # class BankAccount():
@@ -151,9 +140,121 @@
 # print(b.balence)
 # print(b.deposit)
 # print(b.withdrawal)
-# print(b.current_balence)        
+# print(b.current_balence)
 
 
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+# Feature	                       Kaam
+    # Statistics	    :----->     Mean, probability, statistical tests
+    # Optimization      :----->	    Best solution find karna
+    # Integration       :----->	    Integration calculate karna
+    # Linear Algebra    :----->	    Matrix calculations
+    # Probability	    :----->     Probability distribution calculate karna
+    # Signal Processing :----->     Signals ko analyze karna
+# # ======================================================================
+# 1. instance variable
+
+#  har object ki apni alag value hoti hai
+
+
+# class Employees:
+
+#     def __init__(self, name, salary):
+
+#         self.name = name
+#         self.salary = salary
+
+
+# e1 = Employees("mukesh", 20000)
+# e2 = Employees("pratik", 30000)
+# e3 = Employees("Nikhil", 40000)
+
+# print(e1.name)
+# print(e1.salary)
+# print(e2.name)
+# print(e2.salary)
+# print(e3.name)
+# print(e3.salary)
+
+# ===============================================================================
+
+
+# 2. class variable 
+
+
+# ek common value jo sabhi object use kar sakte hai 
+
+# class student:
+
+#      subject = "Aiml"
+
+#      def __init__(self,name):
+#         self.name = name
+
+# e1 = student("mukesh")
+# e2 = student("pratik")
+
+
+# print(e1.name)
+# print(e1.subject)
+# print(e2.name)
+# print(e2.subject)
+
+# ==============================================================
+
+# 4. Instance Method
+
+# object ke data par opration perfome karta hai
+
+# class student:
+
+#     def __init__(self,name,salary):
+#         self.name = name
+#         self.salary = salary
+
+#     def display(self):
+#         print("name:-->",self.name)
+#         print("name:-->",self.salary)
+
+# s = student("mukesh",20000)
+
+# s.display()
+        
+# =============================================================
+
+
+# 5. class method 
+
+# class ke data access ya modify karta hai 
+
+
+# class Employees:  
+
+#     company = "pratik it"
+
+#     @classmethod
+#     def change_company(cls,name):
+#         cls.company = name
+     
+# Employees.change_company("Mukesh it")
+
+# print(Employees.company)
+
+# ===================================================
+
+
+
+# 6. static method
